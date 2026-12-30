@@ -10,7 +10,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
-![Project Image](Linkein-scaper)
+![Project Image](VoiceAgent.jpeg)
 
 ## Overview
 
